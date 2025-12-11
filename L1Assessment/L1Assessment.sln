@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34902.65
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SerialPortDemo", "SerialPortDemo\SerialPortDemo.csproj", "{D991FA59-7262-4C10-ADD4-19378E296CBD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimerDemo", "TimerDemo\TimerDemo.csproj", "{AB1B5315-F07E-4224-97C7-FF3D9980C7C7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D991FA59-7262-4C10-ADD4-19378E296CBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D991FA59-7262-4C10-ADD4-19378E296CBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D991FA59-7262-4C10-ADD4-19378E296CBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D991FA59-7262-4C10-ADD4-19378E296CBD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AB1B5315-F07E-4224-97C7-FF3D9980C7C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB1B5315-F07E-4224-97C7-FF3D9980C7C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB1B5315-F07E-4224-97C7-FF3D9980C7C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB1B5315-F07E-4224-97C7-FF3D9980C7C7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {197C0E44-9928-49BC-91AE-216766D5702A}
+	EndGlobalSection
+EndGlobal
